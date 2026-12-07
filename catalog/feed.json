@@ -1,6 +1,6 @@
 {
-  "version": 13,
-  "updatedAt": "2026-11-23T12:00:36.674Z",
+  "version": 14,
+  "updatedAt": "2026-12-07T12:54:37.703Z",
   "tracks": [
     {
       "id": "shiv-chalisa-ia",
@@ -14828,6 +14828,726 @@
       "image": "https://usercontent.jamendo.com?type=album&id=650246&width=300&trackid=2352238",
       "source": "Jamendo",
       "itemId": "2352238",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2356174",
+      "title": "Late Evening Tar Sonata",
+      "artist": "Dorian Luthier",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2356174&format=mp32&from=app-101eed8d",
+      "duration": 194,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "A Dove Above The Clouds",
+      "genre": "classical",
+      "image": "https://usercontent.jamendo.com?type=album&id=651830&width=300&trackid=2356174",
+      "source": "Jamendo",
+      "itemId": "2356174",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2355761",
+      "title": "Ma Bina | Nepalese Folk Music",
+      "artist": "Kontraa",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2355761&format=mp32&from=app-101eed8d",
+      "duration": 391,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Ma Bina | Nepalese Folk Music",
+      "genre": "pop",
+      "image": "https://usercontent.jamendo.com?type=album&id=651611&width=300&trackid=2355761",
+      "source": "Jamendo",
+      "itemId": "2355761",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2353788",
+      "title": "Tabla (Indian Trap)",
+      "artist": "Janevo",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2353788&format=mp32&from=app-101eed8d",
+      "duration": 135,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Tabla (Indian Trap)",
+      "genre": "world",
+      "image": "https://usercontent.jamendo.com?type=album&id=651068&width=300&trackid=2353788",
+      "source": "Jamendo",
+      "itemId": "2353788",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2353606",
+      "title": "Sitar is a star",
+      "artist": "yeetii",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2353606&format=mp32&from=app-101eed8d",
+      "duration": 119,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Instruments in friendship, harmony and love",
+      "genre": "rock",
+      "image": "https://usercontent.jamendo.com?type=album&id=651009&width=300&trackid=2353606",
+      "source": "Jamendo",
+      "itemId": "2353606",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2353612",
+      "title": "Rock arround sitar",
+      "artist": "yeetii",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2353612&format=mp32&from=app-101eed8d",
+      "duration": 178,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Instruments in friendship, harmony and love",
+      "genre": "rock",
+      "image": "https://usercontent.jamendo.com?type=album&id=651009&width=300&trackid=2353612",
+      "source": "Jamendo",
+      "itemId": "2353612",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2353218",
+      "title": "Punjab (Indian Trap)",
+      "artist": "Janevo",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2353218&format=mp32&from=app-101eed8d",
+      "duration": 140,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Punjab (Indian Trap)",
+      "genre": "world",
+      "image": "https://usercontent.jamendo.com?type=album&id=650800&width=300&trackid=2353218",
+      "source": "Jamendo",
+      "itemId": "2353218",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2352448",
+      "title": "Moksha (Indian Trap)",
+      "artist": "Janevo",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2352448&format=mp32&from=app-101eed8d",
+      "duration": 140,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Moksha (Indian Trap)",
+      "genre": "world",
+      "image": "https://usercontent.jamendo.com?type=album&id=650367&width=300&trackid=2352448",
+      "source": "Jamendo",
+      "itemId": "2352448",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2352358",
+      "title": "Sun of the Orient",
+      "artist": "nikproteus",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2352358&format=mp32&from=app-101eed8d",
+      "duration": 242,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Sun of the Orient",
+      "genre": "folk",
+      "image": "https://usercontent.jamendo.com?type=album&id=650318&width=300&trackid=2352358",
+      "source": "Jamendo",
+      "itemId": "2352358",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2351377",
+      "title": "Kerala (Indian Trap)",
+      "artist": "Janevo",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2351377&format=mp32&from=app-101eed8d",
+      "duration": 141,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Kerala (Indian Trap)",
+      "genre": "world",
+      "image": "https://usercontent.jamendo.com?type=album&id=649839&width=300&trackid=2351377",
+      "source": "Jamendo",
+      "itemId": "2351377",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2349002",
+      "title": "Land Beyond",
+      "artist": "Doug Rice",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2349002&format=mp32&from=app-101eed8d",
+      "duration": 234,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Songs From the Circle",
+      "genre": "ambient",
+      "image": "https://usercontent.jamendo.com?type=album&id=648673&width=300&trackid=2349002",
+      "source": "Jamendo",
+      "itemId": "2349002",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2350864",
+      "title": "Chhath Ke Barat | Hindu Festive Music",
+      "artist": "Kontraa",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2350864&format=mp32&from=app-101eed8d",
+      "duration": 300,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Chhath Ke Barat | Hindu Festive Music",
+      "genre": "indian",
+      "image": "https://usercontent.jamendo.com?type=album&id=649615&width=300&trackid=2350864",
+      "source": "Jamendo",
+      "itemId": "2350864",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2350438",
+      "title": "Siya Ke Ram | Hindu Festive Music",
+      "artist": "Kontraa",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2350438&format=mp32&from=app-101eed8d",
+      "duration": 295,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Siya Ke Ram | Hindu Festive Music",
+      "genre": "indian",
+      "image": "https://usercontent.jamendo.com?type=album&id=649183&width=300&trackid=2350438",
+      "source": "Jamendo",
+      "itemId": "2350438",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2350437",
+      "title": "Jai Hanuman | Hindu Festive Music",
+      "artist": "Kontraa",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2350437&format=mp32&from=app-101eed8d",
+      "duration": 158,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Jai Hanuman | Hindu Festive Music",
+      "genre": "indian",
+      "image": "https://usercontent.jamendo.com?type=album&id=649180&width=300&trackid=2350437",
+      "source": "Jamendo",
+      "itemId": "2350437",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2350434",
+      "title": "He Ram He Ram | Hindu Festive Music",
+      "artist": "Kontraa",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2350434&format=mp32&from=app-101eed8d",
+      "duration": 113,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "He Ram He Ram | Hindu Festive Music",
+      "genre": "indian",
+      "image": "https://usercontent.jamendo.com?type=album&id=649179&width=300&trackid=2350434",
+      "source": "Jamendo",
+      "itemId": "2350434",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2350433",
+      "title": "Krishna | Hindu Festive Music",
+      "artist": "Kontraa",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2350433&format=mp32&from=app-101eed8d",
+      "duration": 172,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Krishna | Hindu Festive Music",
+      "genre": "indian",
+      "image": "https://usercontent.jamendo.com?type=album&id=649178&width=300&trackid=2350433",
+      "source": "Jamendo",
+      "itemId": "2350433",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2350432",
+      "title": "Shiv Tandav Stotram | Hindu Festive Music",
+      "artist": "Kontraa",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2350432&format=mp32&from=app-101eed8d",
+      "duration": 120,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Shiv Tandav Stotram | Hindu Festive Music",
+      "genre": "indian",
+      "image": "https://usercontent.jamendo.com?type=album&id=649177&width=300&trackid=2350432",
+      "source": "Jamendo",
+      "itemId": "2350432",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2350431",
+      "title": "Shree Ganeshay Dheemahi | Hindu Festive Music",
+      "artist": "Kontraa",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2350431&format=mp32&from=app-101eed8d",
+      "duration": 149,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Shree Ganeshay Dheemahi | Hindu Festive Music",
+      "genre": "indian",
+      "image": "https://usercontent.jamendo.com?type=album&id=649176&width=300&trackid=2350431",
+      "source": "Jamendo",
+      "itemId": "2350431",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2350428",
+      "title": "Shyama Aan Baso | Hindu Festive Music",
+      "artist": "Kontraa",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2350428&format=mp32&from=app-101eed8d",
+      "duration": 127,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Shyama Aan Baso | Hindu Festive Music",
+      "genre": "indian",
+      "image": "https://usercontent.jamendo.com?type=album&id=649175&width=300&trackid=2350428",
+      "source": "Jamendo",
+      "itemId": "2350428",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2350421",
+      "title": "Yashomati Maiya Se | Hindu Festive Music",
+      "artist": "Kontraa",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2350421&format=mp32&from=app-101eed8d",
+      "duration": 170,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Yashomati Maiya Se | Hindu Festive Music",
+      "genre": "indian",
+      "image": "https://usercontent.jamendo.com?type=album&id=649171&width=300&trackid=2350421",
+      "source": "Jamendo",
+      "itemId": "2350421",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2346845",
+      "title": "Giallo Oriente",
+      "artist": "Serena Giannini",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2346845&format=mp32&from=app-101eed8d",
+      "duration": 361,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Giallo Oriente",
+      "genre": "filmscore",
+      "image": "https://usercontent.jamendo.com?type=album&id=647767&width=300&trackid=2346845",
+      "source": "Jamendo",
+      "itemId": "2346845",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2344917",
+      "title": "Ayodhya Ki Deepawali | Hindu Festive Music",
+      "artist": "Kontraa",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2344917&format=mp32&from=app-101eed8d",
+      "duration": 184,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Ayodhya Ki Deepawali | Hindu Festive Music",
+      "genre": "pop",
+      "image": "https://usercontent.jamendo.com?type=album&id=646871&width=300&trackid=2344917",
+      "source": "Jamendo",
+      "itemId": "2344917",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2344271",
+      "title": "Bajka indyjska",
+      "artist": "Marcus Scriptor",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2344271&format=mp32&from=app-101eed8d",
+      "duration": 296,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Daleka podr&oacute;ż",
+      "genre": "world",
+      "image": "https://usercontent.jamendo.com?type=album&id=646502&width=300&trackid=2344271",
+      "source": "Jamendo",
+      "itemId": "2344271",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2339759",
+      "title": "Indian Deep House I Free Background Music I Free Music Lab Release",
+      "artist": "Free Music Lab",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2339759&format=mp32&from=app-101eed8d",
+      "duration": 130,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Indian Deep House I Free Background Music I Free Music Lab Relea",
+      "genre": "indian",
+      "image": "https://usercontent.jamendo.com?type=album&id=644458&width=300&trackid=2339759",
+      "source": "Jamendo",
+      "itemId": "2339759",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2335944",
+      "title": "shabana variacio 1",
+      "artist": "Sergi Moya",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2335944&format=mp32&from=app-101eed8d",
+      "duration": 49,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "shabana variacio 1",
+      "genre": "african",
+      "image": "https://usercontent.jamendo.com?type=album&id=642808&width=300&trackid=2335944",
+      "source": "Jamendo",
+      "itemId": "2335944",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2335637",
+      "title": "T es comme ca",
+      "artist": "S.T.M",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2335637&format=mp32&from=app-101eed8d",
+      "duration": 297,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "L'aventure",
+      "genre": "triphop",
+      "image": "https://usercontent.jamendo.com?type=album&id=642655&width=300&trackid=2335637",
+      "source": "Jamendo",
+      "itemId": "2335637",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2334651",
+      "title": "Showtime",
+      "artist": "Sergio DeChiara",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2334651&format=mp32&from=app-101eed8d",
+      "duration": 135,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Sync-ready Instrumentals",
+      "genre": "rock",
+      "image": "https://usercontent.jamendo.com?type=album&id=641558&width=300&trackid=2334651",
+      "source": "Jamendo",
+      "itemId": "2334651",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-1461929",
+      "title": "Poussières Écarlates",
+      "artist": "Silvestro Dice",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=1461929&format=mp32&from=app-101eed8d",
+      "duration": 280,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "- V -",
+      "genre": "hiphop",
+      "image": "https://usercontent.jamendo.com?type=album&id=169597&width=300&trackid=1461929",
+      "source": "Jamendo",
+      "itemId": "1461929",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-1302832",
+      "title": "Kalyani",
+      "artist": "Transcendent Sound Generation",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=1302832&format=mp32&from=app-101eed8d",
+      "duration": 180,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "The Awakening",
+      "genre": "world",
+      "image": "https://usercontent.jamendo.com?type=album&id=154990&width=300&trackid=1302832",
+      "source": "Jamendo",
+      "itemId": "1302832",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-1881979",
+      "title": "Vythiri",
+      "artist": "Shiva III",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=1881979&format=mp32&from=app-101eed8d",
+      "duration": 226,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Kalma",
+      "genre": "downtempo",
+      "image": "https://usercontent.jamendo.com?type=album&id=453193&width=300&trackid=1881979",
+      "source": "Jamendo",
+      "itemId": "1881979",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-1266195",
+      "title": "Asian",
+      "artist": "I.D.",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=1266195&format=mp32&from=app-101eed8d",
+      "duration": 213,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Asian",
+      "genre": "world",
+      "image": "https://usercontent.jamendo.com?type=album&id=326306&width=300&trackid=1266195",
+      "source": "Jamendo",
+      "itemId": "1266195",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-1155567",
+      "title": "Saraswati",
+      "artist": "Aufklarung",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=1155567&format=mp32&from=app-101eed8d",
+      "duration": 332,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Saraswati",
+      "genre": "pop",
+      "image": "https://usercontent.jamendo.com?type=album&id=138631&width=300&trackid=1155567",
+      "source": "Jamendo",
+      "itemId": "1155567",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-1825872",
+      "title": "Relaxation",
+      "artist": "Mikaël Paranthoën",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=1825872&format=mp32&from=app-101eed8d",
+      "duration": 185,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Relaxation",
+      "genre": "ambient",
+      "image": "https://usercontent.jamendo.com?type=album&id=392042&width=300&trackid=1825872",
+      "source": "Jamendo",
+      "itemId": "1825872",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-1802750",
+      "title": "Mosquito",
+      "artist": "ChillPanic",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=1802750&format=mp32&from=app-101eed8d",
+      "duration": 182,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Divine Intervention",
+      "genre": "alternativerock",
+      "image": "https://usercontent.jamendo.com?type=album&id=197186&width=300&trackid=1802750",
+      "source": "Jamendo",
+      "itemId": "1802750",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2159442",
+      "title": "Ramadan Kareem",
+      "artist": "ForestMusic",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2159442&format=mp32&from=app-101eed8d",
+      "duration": 136,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Ramadan Kareem",
+      "genre": "middleeastern",
+      "image": "https://usercontent.jamendo.com?type=album&id=561899&width=300&trackid=2159442",
+      "source": "Jamendo",
+      "itemId": "2159442",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-236348",
+      "title": "All my life",
+      "artist": "Grace Valhalla",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=236348&format=mp32&from=app-101eed8d",
+      "duration": 266,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "SummerCamp",
+      "genre": "electronic",
+      "image": "https://usercontent.jamendo.com?type=album&id=34523&width=300&trackid=236348",
+      "source": "Jamendo",
+      "itemId": "236348",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-2157690",
+      "title": "Ramadan Turkish",
+      "artist": "ForestMusic",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=2157690&format=mp32&from=app-101eed8d",
+      "duration": 131,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Ramadan Turkish",
+      "genre": "middleeastern",
+      "image": "https://usercontent.jamendo.com?type=album&id=561376&width=300&trackid=2157690",
+      "source": "Jamendo",
+      "itemId": "2157690",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-1139989",
+      "title": "You fill my soul (Single)",
+      "artist": "John Option",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=1139989&format=mp32&from=app-101eed8d",
+      "duration": 130,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "You fill my soul (Single)",
+      "genre": "blues",
+      "image": "https://usercontent.jamendo.com?type=album&id=136875&width=300&trackid=1139989",
+      "source": "Jamendo",
+      "itemId": "1139989",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-1845355",
+      "title": "Eastern Dancer",
+      "artist": "Marek Gall",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=1845355&format=mp32&from=app-101eed8d",
+      "duration": 137,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Eastern Dancer",
+      "genre": "world",
+      "image": "https://usercontent.jamendo.com?type=album&id=329573&width=300&trackid=1845355",
+      "source": "Jamendo",
+      "itemId": "1845355",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-1029973",
+      "title": "1rst wraith",
+      "artist": "1KA",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=1029973&format=mp32&from=app-101eed8d",
+      "duration": 164,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "A SIBERIAN PANTHER",
+      "genre": "electronic",
+      "image": "https://usercontent.jamendo.com?type=album&id=121109&width=300&trackid=1029973",
+      "source": "Jamendo",
+      "itemId": "1029973",
+      "license": "Creative Commons"
+    },
+    {
+      "id": "jam-1812333",
+      "title": "Messenger",
+      "artist": "Music is Love",
+      "url": "https://prod-1.storage.jamendo.com/?trackid=1812333&format=mp32&from=app-101eed8d",
+      "duration": 244,
+      "deity": "general",
+      "lang": "en",
+      "tags": [
+        "instrumental"
+      ],
+      "album": "Messenger",
+      "genre": "indian",
+      "image": "https://usercontent.jamendo.com?type=album&id=336927&width=300&trackid=1812333",
+      "source": "Jamendo",
+      "itemId": "1812333",
       "license": "Creative Commons"
     }
   ],
